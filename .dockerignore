@@ -1,9 +1,12 @@
 .venv/
+.venv-win/
 __pycache__/
 *.pyc
 .git/
+.github/
 .gitignore
+.pytest_cache/
+tests/
 README.md
-model.joblib
 .DS_Store
 .vscode/

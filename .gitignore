@@ -1,10 +1,11 @@
-cat > .gitignore << 'EOF'
-# Python virtual environment
+# Python virtual environments
 .venv/
+.venv-win/
 
 # Python caches
 __pycache__/
 *.pyc
+.pytest_cache/
 
 # Secrets / environment variables
 .env
@@ -16,6 +17,5 @@ __pycache__/
 .vscode/
 .idea/
 
-#Trained ML models
-*.joblib
-EOF
+# Local model cache
+models/

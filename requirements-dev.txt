@@ -1,0 +1,5 @@
+# Lightweight test dependencies: the model is replaced by a fake in the tests
+fastapi>=0.115
+pydantic>=2.7
+httpx>=0.27
+pytest>=8.0
